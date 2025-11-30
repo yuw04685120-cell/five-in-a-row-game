@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>五子棋游戏</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="game-container">
+        <h1>五子棋游戏</h1>
+        
+        <div class="game-info">
+            <div class="current-player">
+                当前玩家: <span id="current-player">黑棋</span>
+            </div>
+            <div class="game-status" id="game-status">
+                游戏进行中
+            </div>
+        </div>
+        
+        <div class="game-board" id="game-board">
+            <!-- 棋盘将通过JavaScript动态生成 -->
+        </div>
+        
+        <div class="controls">
+            <button id="reset-btn" class="reset-btn">重新开始</button>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
